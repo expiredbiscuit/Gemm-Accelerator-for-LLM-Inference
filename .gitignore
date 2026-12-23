@@ -1,0 +1,14 @@
+# build output (Vitis HLS / v++ / Vivado)
+build/
+_x/
+.Xil/
+*.log
+*.jou
+*.xo
+*.xclbin
+# grader credentials
+hw_token.txt
+*.token
+.env
+# design report (kept locally, not published)
+docs/GEMM_Design_Report.pdf

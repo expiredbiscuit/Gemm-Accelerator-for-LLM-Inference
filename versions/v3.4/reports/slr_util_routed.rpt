@@ -1,0 +1,101 @@
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
+---------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2025.1 (lin64) Build 6140274 Wed May 21 22:58:25 MDT 2025
+| Date         : Fri Oct  9 18:47:44 2026
+| Host         : node02.local running 64-bit CentOS Stream release 8
+| Command      : report_utilization -slr -file slr_util_routed.rpt -pb slr_util_routed.pb
+| Design       : level0_wrapper
+| Device       : xcu50-fsvh2104-2-e
+| Speed File   : -2
+| Design State : Routed
+---------------------------------------------------------------------------------------------------------------------------------------------
+
+Utilization Design Information
+
+Table of Contents
+-----------------
+1. SLR Connectivity
+2. SLR Connectivity Matrix
+3. SLR CLB Logic and Dedicated Block Utilization
+4. SLR IO Utilization
+
+1. SLR Connectivity
+-------------------
+
++----------------------------------+------+-------+-----------+-------+
+|                                  | Used | Fixed | Available | Util% |
++----------------------------------+------+-------+-----------+-------+
+| SLR1 <-> SLR0                    | 7084 |       |     23040 | 30.75 |
+|   SLR0 -> SLR1                   | 2911 |       |           | 12.63 |
+|     Using TX_REG only            |   13 |     0 |           |       |
+|     Using RX_REG only            |   50 |     0 |           |       |
+|     Using Both TX_REG and RX_REG |    0 |     0 |           |       |
+|   SLR1 -> SLR0                   | 4173 |       |           | 18.11 |
+|     Using TX_REG only            |    8 |     0 |           |       |
+|     Using RX_REG only            |    0 |     0 |           |       |
+|     Using Both TX_REG and RX_REG |    0 |     0 |           |       |
++----------------------------------+------+-------+-----------+-------+
+| Total SLLs Used                  | 7084 |       |           |       |
++----------------------------------+------+-------+-----------+-------+
+
+
+2. SLR Connectivity Matrix
+--------------------------
+
++-----------+------+------+
+| FROM \ TO | SLR1 | SLR0 |
++-----------+------+------+
+| SLR1      |    0 | 4173 |
+| SLR0      | 2911 |    0 |
++-----------+------+------+
+
+
+3. SLR CLB Logic and Dedicated Block Utilization
+------------------------------------------------
+
++----------------------------+--------+--------+--------+--------+
+|          Site Type         |  SLR0  |  SLR1  | SLR0 % | SLR1 % |
++----------------------------+--------+--------+--------+--------+
+| CLB                        |  39518 |  33693 |  71.90 |  62.39 |
+|   CLBL                     |  20787 |  17894 |  70.99 |  61.11 |
+|   CLBM                     |  18731 |  15799 |  72.94 |  63.91 |
+| CLB LUTs                   | 212818 | 188773 |  48.40 |  43.70 |
+|   LUT as Logic             | 168053 | 137445 |  38.22 |  31.82 |
+|     using O5 output only   |   3178 |    806 |   0.72 |   0.19 |
+|     using O6 output only   | 111362 |  86791 |  25.33 |  20.09 |
+|     using O5 and O6        |  53513 |  49848 |  12.17 |  11.54 |
+|   LUT as Memory            |  44765 |  51328 |  21.79 |  25.95 |
+|     LUT as Distributed RAM |  40474 |  49546 |  19.70 |  25.05 |
+|       using O6 output only |  31232 |  40186 |  15.20 |  20.32 |
+|       using O5 and O6      |   9242 |   9360 |   4.50 |   4.73 |
+|     LUT as Shift Register  |   4291 |   1782 |   2.09 |   0.90 |
+|       using O6 output only |   3329 |   1782 |   1.62 |   0.90 |
+|       using O5 and O6      |    962 |      0 |   0.47 |   0.00 |
+| CLB Registers              | 238821 | 153389 |  27.16 |  17.75 |
+| CARRY8                     |   5515 |   5069 |  10.03 |   9.39 |
+| F7 Muxes                   |   7006 |   5958 |   3.19 |   2.76 |
+| F8 Muxes                   |   2644 |   2749 |   2.41 |   2.55 |
+| F9 Muxes                   |      0 |      0 |   0.00 |   0.00 |
+| Block RAM Tile             |    420 |    292 |  62.50 |  43.45 |
+|   RAMB36/FIFO              |    345 |    220 |  51.34 |  32.74 |
+|   RAMB18                   |    150 |    144 |  11.16 |  10.71 |
+| URAM                       |      9 |      0 |   2.81 |   0.00 |
+| DSPs                       |   1275 |   1584 |  44.27 |  51.56 |
+| Unique Control Sets        |   6461 |   3975 |   5.88 |   3.68 |
++----------------------------+--------+--------+--------+--------+
+* Note: Available Control Sets based on CLB Registers / 8
+
+
+4. SLR IO Utilization
+---------------------
+
++-----------+-----------+---------+------------+----------+------------+----------+-----+
+| SLR Index | Used IOBs | (%)IOBs | Used IPADs | (%)IPADs | Used OPADs | (%)OPADs | GTs |
++-----------+-----------+---------+------------+----------+------------+----------+-----+
+| SLR1      |         7 |    3.37 |          0 |     0.00 |          0 |     0.00 |   0 |
+| SLR0      |         3 |    1.44 |          0 |     0.00 |          0 |     0.00 |  16 |
++-----------+-----------+---------+------------+----------+------------+----------+-----+
+| Total     |        10 |         |          0 |          |          0 |          |  16 |
++-----------+-----------+---------+------------+----------+------------+----------+-----+
+
+
