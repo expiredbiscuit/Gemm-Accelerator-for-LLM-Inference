@@ -1,3 +1,5 @@
+# README
+
 This is a single-precision matrix-multiply kernel (`C = A · B`) for the AMD/Xilinx **Alveo U50**,
 written in Vitis HLS C++. It was built for a course mini-project. The grader times the kernel
 on a 768³ square GEMM and on the matrix shapes of a small language model. It then runs that
